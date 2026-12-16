@@ -218,7 +218,7 @@ All values are `#define`s at the top of `main.c`.
 
 The robot starts at the beginning of the maze, follows the line to the T-intersection, turns around, comes back and stops at the dead end.
 
-**Video:** PASTE_VIDEO_LINK_HERE
+**Video:** https://youtube.com/shorts/jnjjsCV79SA?is=Jc66hek3THyYA5Sc
 
 ---
 
